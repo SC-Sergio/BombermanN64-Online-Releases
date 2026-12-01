@@ -1,0 +1,19 @@
+{
+  "version": "0.2.0-preview.5",
+  "notes": "Fase 3A/3B: optimizacion de netplay (latencia inteligente + delay individual + ruta Tailscale), precalentamiento de shaders y fix single-threaded RDP, correccion de mandos SDL/XInput, perfiles graficos 1x/2x/4x/8x independientes, panoramico 16:9 sincronizado (Experimental), telemetria real y actualizador corregido para previews.",
+  "pub_date": "2026-12-01T04:45:51Z",
+  "compat": {
+    "backend": "gopher64-1.2.4",
+    "backend_sha256": "fb73db8e3f532b68c6fce0a0171f3683cb1899659664c683e50e59729d9ecb8f",
+    "protocol": 2,
+    "gameplay_version": "classic-1",
+    "minimum_compatible_launcher": "0.2.0-preview.1"
+  },
+  "platforms": {
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWElFZ0l4NXIzcHFEU25GdWxXZlNIZ3JadEkybExzZXR3VnZ2dzdZSEdSK1lrQkxacFc3RnBTNGpnVlhCMGVKM2IvOXNJL3JQdEdFb1FIK3duTDI5Z1RLNW9TbzBGaHdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTAwMzQ5CWZpbGU6Qm9tYmVybWFuIDY0IE9ubGluZSBNdWx0aXBsYXllcl8wLjIuMC1wcmV2aWV3LjVfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMi4wLXByZXZpZXcuNQpXdGhWdTRDRnExQ3BGc0E3elBwYTVjNHczSW1PSUI2Ym85MENreEtsRTJQOEJRTUhXRGpxRzN6NzVQUVpCWFN2cXh3NDAvR3hqWldmOWJzRWJwTEVEdz09Cg==",
+      "url": "https://github.com/SC-Sergio/BombermanN64-Online-Releases/releases/download/v0.2.0-preview.5/Bomberman64-Online-v0.2.0-preview.5-Setup.exe",
+      "sha256": "8501042afb24c6c0ab4fd1f08b22bd4e2701ce13a997edf8d0e1bab516a23156"
+    }
+  }
+}
