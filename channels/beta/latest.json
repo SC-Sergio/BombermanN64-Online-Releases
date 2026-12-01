@@ -1,19 +1,19 @@
 {
-  "version": "0.3.0-preview.1",
-  "notes": "Fase 3C (0.3.0-preview.1): Battle Mejorado real con parche MIPS reversible y CIC-6102 CRC, 5 dificultades de CPU (Facil..Tryhard) por plaza, 5 bombas nuevas (Electrica, Perforante, Hielo, Racimo, Gravedad), panoramico 16:9 HD validado en 3P/4P y avisos automaticos de shaders.",
-  "pub_date": "2026-12-01T08:52:31Z",
+  "version": "0.3.0-preview.2",
+  "notes": "Fase 3D (enhanced-0.2.0): Bomba de Rebote completa, 6 bombas auditadas con identidad visual 3D mejorada, 4 modos de obtencion, balance determinista, CPU Tryhard v2, perfiles de partida, diagnostico battle_enhanced.json y UI reorganizada.",
+  "pub_date": "2026-12-01T12:03:03Z",
   "compat": {
     "backend": "gopher64-1.2.4",
     "backend_sha256": "fb73db8e3f532b68c6fce0a0171f3683cb1899659664c683e50e59729d9ecb8f",
     "protocol": 2,
-    "gameplay_version": "enhanced-0.1.0",
+    "gameplay_version": "enhanced-0.2.0",
     "minimum_compatible_launcher": "0.2.0-preview.1"
   },
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWElFZ0l4NXIzcHBIVVlHSmZuWVZnTE9tYktqTzkvMmpoV3Z0dlk5bkNCdXlKRG8vaWNBclRqTFlkS2NsNEV1bFVJeG5Gb0JBVW84MWlGKzdSQ0hrK1NjUyt0VE9xVUFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTE1MTQ5CWZpbGU6Qm9tYmVybWFuIDY0IE9ubGluZSBNdWx0aXBsYXllcl8wLjMuMC1wcmV2aWV3LjFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMy4wLXByZXZpZXcuMQp1cmxiWnpXblpVTWdVcEdOZHVCOHJHY2ptZjJSeDFFKzJwaG56dks1VnlxT2ZhNzUrRkFoNEFKcWQyampZa0ozbVptR2pLVlBrOVBNMHJKeTNvYXJEQT09Cg==",
-      "url": "https://github.com/SC-Sergio/BombermanN64-Online-Releases/releases/download/v0.3.0-preview.1/Bomberman64-Online-v0.3.0-preview.1-Setup.exe",
-      "sha256": "0744c2122440cd9dbc952641df8e591a90a0123678ed90d206ddf4fde96c8ff6"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWElFZ0l4NXIzcHNnZzZFdGFRSW4zK2RZOXBJQjJobzcycnBJYzlySUpFSitIaFR4bFdFREZHdXc3YlZjVWJocm9PT2x3VHU3YWZHQWFHZUhMVzBhdjZIUHhKN3Q0dEFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTI2NTgyCWZpbGU6Qm9tYmVybWFuIDY0IE9ubGluZSBNdWx0aXBsYXllcl8wLjMuMC1wcmV2aWV3LjJfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMy4wLXByZXZpZXcuMgoyZU5oOXptUEZkeWJoNXRiUDcya3ZSdzdveklYQURiRjFXeXpmL2dQbks5OW9ESXFQTWtJTENSNEFub2JScUNrY0RQUlMzNzFhelR2YUFhSmt5WjZCQT09Cg==",
+      "url": "https://github.com/SC-Sergio/BombermanN64-Online-Releases/releases/download/v0.3.0-preview.2/Bomberman64-Online-v0.3.0-preview.2-Setup.exe",
+      "sha256": "564d51bc76523f8e1acd3414a7db6f02c21dac1772651bca6f87f9938bbd24c6"
     }
   }
 }
