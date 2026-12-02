@@ -1,19 +1,19 @@
 {
-  "version": "0.4.0-preview.1",
-  "notes": "Fase 4 (enhanced-0.3.0): 2 nuevos escenarios 3D propios (Fortaleza Volcanica y Glaciar Extremo), 3 potenciadores nuevos (Escudo, Anticongelacion, Antigravedad), Ruleta de Arsenal, Torneo multirronda, selector visual de arenas, perfiles inteligentes de rendimiento y optimizacion MIPS.",
-  "pub_date": "2026-12-01T16:06:11Z",
+  "version": "0.6.0-preview.1",
+  "notes": "Fase 6: opciones dentro de los menús originales del juego (rayitas de CPU, escenarios nuevos en Stage Select, BOMBAS | PODERES | REGLAS en Battle Options), paneles de empate y revancha, Team Battle 2v2 y corrección del congelamiento al terminar ronda en Rotación. Todos los jugadores de la sala deben usar 0.6.0-preview.1.",
+  "pub_date": "2026-12-02T23:36:25Z",
   "compat": {
     "backend": "gopher64-1.2.4",
     "backend_sha256": "fb73db8e3f532b68c6fce0a0171f3683cb1899659664c683e50e59729d9ecb8f",
     "protocol": 2,
-    "gameplay_version": "enhanced-0.3.0",
+    "gameplay_version": "enhanced-0.5.0",
     "minimum_compatible_launcher": "0.2.0-preview.1"
   },
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWElFZ0l4NXIzcG83NGlyT1Qzd2h0VkNVN3Q2TTJKUTg0K0RkVVRvUjAybkdTaEVTaktwYXFsZ0Z5NURYbWg4VFpoRUp5TFRHdVlUNUhvanJCaExwS3BNcVpvT1N3dWdnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTQxMTY5CWZpbGU6Qm9tYmVybWFuIDY0IE9ubGluZSBNdWx0aXBsYXllcl8wLjQuMC1wcmV2aWV3LjFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNC4wLXByZXZpZXcuMQp3aXBPK3RIMEdWL2dBQ2Z6YTd6bENXdXlyRGYrdCtvU0pYUlU2SURNRy8yNDhIeUpPaGcyVGxkenRxeUlFaytPaVhsZTM0REtobmVaeWpHV2Fuck5BZz09Cg==",
-      "url": "https://github.com/SC-Sergio/BombermanN64-Online-Releases/releases/download/v0.4.0-preview.1/Bomberman64-Online-v0.4.0-preview.1-Setup.exe",
-      "sha256": "438e80e95b7ab253c9234cf18f1cb9a4443bc3985f9b48d9383654465b3670f6"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWElFZ0l4NXIzcGwwWUZlVHVDMlN3d0RoaS8vOXlCUWlWOVlubjAzM1YxdUpFVTVpU0FHZ0gvSHl6QWgzNk94bElRUXFBVWlDTUl0em42S0dyUTVwTnNnZkN3ZnVRT1F3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjUzOTQwCWZpbGU6Qm9tYmVybWFuIDY0IE9ubGluZSBNdWx0aXBsYXllcl8wLjYuMC1wcmV2aWV3LjFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNi4wLXByZXZpZXcuMQo1dm05R1JyVDhKUWVoaUhTeXdsMktaakk0R0xScUFGTG9oUHNuQTJ3NXBib0ppbzZMZ0U3RU93WFZiMG9lSDNsRnUxRVhoVGErQmNjeEhjRlFmT2hCZz09Cg==",
+      "url": "https://github.com/SC-Sergio/BombermanN64-Online-Releases/releases/download/v0.6.0-preview.1/Bomberman64-Online-v0.6.0-preview.1-Setup.exe",
+      "sha256": "364436fb0e255ddb4bc948c346490088024fa2346c4bb52af55a655ae5064719"
     }
   }
 }
