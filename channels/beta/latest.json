@@ -1,7 +1,7 @@
 {
-  "version": "0.6.0-preview.2",
-  "notes": "Correcciones del playtest de 0.6.0-preview.1: sin botones superpuestos en Stage Select, unirse solo con el codigo, HUD unico, mandos Nintendo y teclado, CPU Tryhard v4.6. Version preview.",
-  "pub_date": "2026-12-03T14:01:09Z",
+  "version": "0.6.0-preview.3",
+  "notes": "Sala de espera rediseñada: los jugadores P1-P4 se ven arriba al unirse, barra fija para iniciar la batalla o marcar listo y menos texto. Corregido el scroll del launcher (la rueda no bajaba en las pantallas largas). Compatible con 0.6.0-preview.2. Version preview.",
+  "pub_date": "2026-12-03T15:49:58Z",
   "compat": {
     "backend": "gopher64-1.2.4",
     "backend_sha256": "fb73db8e3f532b68c6fce0a0171f3683cb1899659664c683e50e59729d9ecb8f",
@@ -11,9 +11,9 @@
   },
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWElFZ0l4NXIzcHQ5WjhDS3hrRFB6VW5mOU1hdEpXZmFiUmhIOHpsK0daUlRPcXlmOWxnQ3lNaHExV2xZcHNvOWE2NUVoTm9jTkFYWWhRZjNFbENMQndmNnhacDJldFE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzA2NDY4CWZpbGU6Qm9tYmVybWFuIDY0IE9ubGluZSBNdWx0aXBsYXllcl8wLjYuMC1wcmV2aWV3LjJfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNi4wLXByZXZpZXcuMgp4eHBwemFvSjlLNDFiRGozSkNzMU1EMVhQNFU1d1BwUk9ac3BHdlpYeE1yd21tYVNzZE5BSmFvN2tTMEJETE03dkFkSjd0bG1pZGRZQVB2OVVSWHZCQT09Cg==",
-      "url": "https://github.com/SC-Sergio/BombermanN64-Online-Releases/releases/download/v0.6.0-preview.2/Bomberman64-Online-v0.6.0-preview.2-Setup.exe",
-      "sha256": "ef965119c95a48159b97e61898b45ecd9a5533f05336cad127073145675e090d"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWElFZ0l4NXIzcG9zVE5xaEl0WkxMSjB2dmFpUjVqejlaL0ZMc1MwS2JqOEF1N3RVKzVuMU5PanZlQnZjUllDbERUQTJQVzJJanpSV3JLRHA2a2xDZ3ZBNVhtUTc1YWdFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzEyOTk2CWZpbGU6Qm9tYmVybWFuIDY0IE9ubGluZSBNdWx0aXBsYXllcl8wLjYuMC1wcmV2aWV3LjNfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNi4wLXByZXZpZXcuMwpkVjhpTUxyZ0VRWWNRQWxDK1AzeERjRVZrTFFrSEtLVnAvaFlFVUR0MkROU1RJbWt3R0doNUd5Q296UlJscTJsalcxcC93WDJrZXQ2Q0JzMC8wYWtDZz09Cg==",
+      "url": "https://github.com/SC-Sergio/BombermanN64-Online-Releases/releases/download/v0.6.0-preview.3/Bomberman64-Online-v0.6.0-preview.3-Setup.exe",
+      "sha256": "95070b2a403086e887596c09f7d8a97cc55a8d31182a9a2f88b61a93eabc09fa"
     }
   }
 }
