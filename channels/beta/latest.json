@@ -1,19 +1,19 @@
 {
-  "version": "0.6.0-preview.3",
-  "notes": "Sala de espera rediseñada: los jugadores P1-P4 se ven arriba al unirse, barra fija para iniciar la batalla o marcar listo y menos texto. Corregido el scroll del launcher (la rueda no bajaba en las pantallas largas). Compatible con 0.6.0-preview.2. Version preview.",
-  "pub_date": "2026-12-03T15:49:58Z",
+  "version": "0.6.0-preview.4",
+  "notes": "Hotfix del playtest de 3 jugadores: arranque transaccional (si un jugador no arranca, la partida se cancela para todos en 75 s como mucho, con la etapa y el jugador, y la sala sigue abierta), un mando que no responde ya no bloquea (pasa a teclado), panoramico 16:9 sin deformar ni perder detalle (caras, reloj y textos), aviso al usar 2f con 3 jugadores, correccion de perfiles de teclado con teclas repetidas y diagnostico con eventos de Windows. Battle Mejorado pasa a enhanced-0.6.1: todos los jugadores deben actualizar. Version preview.",
+  "pub_date": "2026-12-07T06:51:10Z",
   "compat": {
     "backend": "gopher64-1.2.4",
     "backend_sha256": "fb73db8e3f532b68c6fce0a0171f3683cb1899659664c683e50e59729d9ecb8f",
     "protocol": 2,
-    "gameplay_version": "enhanced-0.6.0",
+    "gameplay_version": "enhanced-0.6.1",
     "minimum_compatible_launcher": "0.2.0-preview.1"
   },
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWElFZ0l4NXIzcG9zVE5xaEl0WkxMSjB2dmFpUjVqejlaL0ZMc1MwS2JqOEF1N3RVKzVuMU5PanZlQnZjUllDbERUQTJQVzJJanpSV3JLRHA2a2xDZ3ZBNVhtUTc1YWdFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzEyOTk2CWZpbGU6Qm9tYmVybWFuIDY0IE9ubGluZSBNdWx0aXBsYXllcl8wLjYuMC1wcmV2aWV3LjNfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNi4wLXByZXZpZXcuMwpkVjhpTUxyZ0VRWWNRQWxDK1AzeERjRVZrTFFrSEtLVnAvaFlFVUR0MkROU1RJbWt3R0doNUd5Q296UlJscTJsalcxcC93WDJrZXQ2Q0JzMC8wYWtDZz09Cg==",
-      "url": "https://github.com/SC-Sergio/BombermanN64-Online-Releases/releases/download/v0.6.0-preview.3/Bomberman64-Online-v0.6.0-preview.3-Setup.exe",
-      "sha256": "95070b2a403086e887596c09f7d8a97cc55a8d31182a9a2f88b61a93eabc09fa"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWElFZ0l4NXIzcGtOUVhwMzY0MFd6MndiM1ZHVzBHZW5pQTVuSDZVVUtKeG05UnBGelVZSWtxd1ZxNi9MaGRSS1dCUDE1WWVxYmFJQmZ3ZDI3UWE3Nk9UOUZMd1NkV1FFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjI2MjY5CWZpbGU6Qm9tYmVybWFuIDY0IE9ubGluZSBNdWx0aXBsYXllcl8wLjYuMC1wcmV2aWV3LjRfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNi4wLXByZXZpZXcuNApnZnc3TkRzOGxWQVc0MVp1NCs1OUl1ZDFLd3ZJZjFjV01aajFBNW1IZ1pEdysxYktoZlFoWmZhSU93R0NUZGx2enRUcjBmdytVYVJudmVIRzYyaytBZz09Cg==",
+      "url": "https://github.com/SC-Sergio/BombermanN64-Online-Releases/releases/download/v0.6.0-preview.4/Bomberman64-Online-v0.6.0-preview.4-Setup.exe",
+      "sha256": "1013c619de4602829cc2a993a9317b0c686b0200afebe6d48b66cd022f5e6c81"
     }
   }
 }
